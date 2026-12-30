@@ -2,8 +2,8 @@
 
 IEEE Global Robot Championship 2026, Robot Arm AI Challenge. Rules & Regulations v1.0 FINAL, sections 5.4.1.8 to 5.4.1.11. Game 1 (Pick-and-Place): Round 1 Colour Sort, Round 2 Shape Sort, Round 3 Dynamic Sort.
 
-Team: `<TEAM NAME>`
-Repository: `<PRIVATE GITHUB URL>`
+Team: TORC
+Repository: https://github.com/Stef188/ieee-robot-arm-2026
 Date: 26 Nov 2026
 
 This document describes the system **as it is actually implemented**. Every number comes from the code, data and logs in this repository.
@@ -264,7 +264,7 @@ Every run logs `"<arm> arm grasp-pose model: neural network (GraspNet)"` to `sor
 
 **Retrain ShapeNet:** `python classical	rain_shape_net.py` (`SHAPE_DEMOS=0` = photo session only, as used).
 
-**Large files:** `<SECURE LINK TO ieee_colour_v2 DATASET>`
+**Large files:** available on request
 
 ---
 

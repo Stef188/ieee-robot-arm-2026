@@ -1,6 +1,6 @@
-TEAM: <TEAM NAME>                         (rename this folder TEAM_NAME to the team name)
+TEAM: TORC
 IEEE Global Robot Championship 2026 - Robot Arm AI Challenge - Game 1: Pick-and-Place
-Submission under Rules & Regulations v1.0 FINAL, 5.4.1.8 - 5.4.1.11.   Repository: https://github.com/Stef188/ieee-robot-arm-2026 (private)
+Submission under Rules & Regulations v1.0 FINAL, 5.4.1.8 - 5.4.1.11.   Repository: https://github.com/Stef188/ieee-robot-arm-2026
 
 START HERE: TECHNICAL_DOCUMENTATION.md - covers items a-h of 5.4.1.10 (architecture, AI models, datasets, training,
 code/weights/instructions, autonomous perception + decision-making + manipulation, third-party declaration,
