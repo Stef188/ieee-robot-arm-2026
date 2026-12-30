@@ -30,17 +30,18 @@ FOLDERS
                       shape_net_2026*.txt = earlier attempts on the demo data
 
 EXTERNAL / LARGE FILES (raw LeRobot datasets, too large for GitHub)
-  ieee_colour_v2      (202 episodes, colour-sorting demonstrations):   Google Drive (access on request): https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link
-  ieee_shape_clean    (229 episodes, shape-sorting demonstrations):    Google Drive (access on request): https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link
-  ieee_shape_v2       (33 episodes):                                   Google Drive (access on request): https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link
+  ieee_colour_v2      (202 episodes, colour-sorting demonstrations):   available on request
+  ieee_shape_clean    (229 episodes, shape-sorting demonstrations):    available on request
+  ieee_shape_v2       (33 episodes):                                   available on request
 
 GAME 2 (Two-Arm Coordination) - imitation learning, LeRobot ACT
   Game_02_Round_01 = Pouring  : ACT 200k steps on ieee_pour (75 demos, 101k frames, 3 cameras)
   Game_02_Round_02 = Folding  : ACT 200k steps on ieee_fold_new_clean (43 demos, 56k frames, 3 cameras)
-  Model weights (207 MB each) and datasets are larger than GitHub's limit: kept on the team laptop,
-  Google Drive: https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link . Details: each round's README.txt and TECHNICAL_DOCUMENTATION.md (Game 2).
+  Model weights (207 MB each) and datasets are larger than GitHub's limit: models at
+  https://github.com/Stef188/ieee-robot-arm-2026/releases/tag/models-v1 . Details: each round's README.txt and TECHNICAL_DOCUMENTATION.md (Game 2).
 
-DATASETS AND MODEL WEIGHTS (all games): https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link
-  datasets/ ieee_colour_v2, ieee_shape_clean, ieee_shape_v2, ieee_pour, ieee_fold_new_clean, classical_shape_data
-  models/   ACT policies: pour 200k, fold 200k, colour 200k + 139-demo 20k fine-tune, shape 110k
-  (README.txt in the Drive folder explains each zip.) Access is restricted - judges are added on request.
+DATASETS AND MODEL WEIGHTS
+  models/   ACT policies (pour 200k, fold 200k, colour 200k + 139-demo 20k fine-tune, shape 110k):
+            https://github.com/Stef188/ieee-robot-arm-2026/releases/tag/models-v1
+  datasets/ ieee_colour_v2, ieee_shape_clean, ieee_shape_v2, ieee_pour, ieee_fold_new_clean, classical_shape_data:
+            available on request

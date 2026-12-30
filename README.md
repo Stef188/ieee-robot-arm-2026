@@ -11,6 +11,10 @@ top camera ──► perception ──► decision ──► GraspNet ──► 
                angle, shape     which arm      joint angles
 ```
 
+<img src="docs/images/teleop.webp" width="640" alt="Two SO-101 arms being driven by teleoperation">
+
+*Teaching by demonstration: the two follower arms copy a person moving the leader arms.*
+
 | What the robot sees in the lab | The same system at the venue |
 |---|---|
 | <img src="docs/images/vision.jpg" width="420"> | <img src="docs/images/venue.jpg" width="420"> |
@@ -87,7 +91,7 @@ Set your serial ports and cameras in [`config.bat`](config.bat).
 | [`Game_02_Round_01/`](Game_02_Round_01), [`Game_02_Round_02/`](Game_02_Round_02) | pouring and folding scripts and notes |
 | [`TECHNICAL_DOCUMENTATION.md`](TECHNICAL_DOCUMENTATION.md) | full architecture, datasets, training and evaluation |
 
-Raw datasets and ACT weights are too large for GitHub and are available on request.
+**Trained ACT models:** [download from the release](https://github.com/Stef188/ieee-robot-arm-2026/releases/tag/models-v1). Raw datasets are too large for GitHub and are available on request.
 
 ## Future work
 

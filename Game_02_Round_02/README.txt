@@ -10,5 +10,5 @@ Dataset  : ieee_fold_new_clean - 43 teleoperated two-arm demonstrations with the
            Cleaned with training-notes/CLEAN_NEW.bat (idle start/end frames trimmed).
 Inference: on the laptop wired to the arms only, no network (training-notes/RUN.bat).
 
-models/ and data/: the model (207 MB) and dataset are larger than GitHub's 100 MB file limit; they are kept
-on the team laptop and shared with the judges through Google Drive: https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link (access on request)
+models/ and data/: the model (207 MB) and dataset are larger than GitHub's 100 MB file limit; models:
+https://github.com/Stef188/ieee-robot-arm-2026/releases/tag/models-v1 . Datasets: available on request.

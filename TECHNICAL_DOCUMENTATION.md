@@ -400,8 +400,8 @@ component; everything else is trained from scratch on our own demonstrations.
 - Training scripts: `Game_02_Round_0x/training-notes/TRAIN*.bat`.
 
 **e. Code and weights.** LeRobot (open source) plus our `RECORD`/`TRAIN`/`RUN` scripts in each round's
-`training-notes/`. The weights (207 MB per model) are above GitHub's file limit, so they are shared with the judges on Google Drive:
-https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link (access on request).
+`training-notes/`. The weights (207 MB per model) are above GitHub's file limit, so they are published as a release:
+https://github.com/Stef188/ieee-robot-arm-2026/releases/tag/models-v1
 
 **f. Autonomy.** Perception and decision-making are learned end to end. The policy sees the cup/cloth and both
 grippers in the camera images and outputs both arms' motions; there is no hand-written trajectory.
