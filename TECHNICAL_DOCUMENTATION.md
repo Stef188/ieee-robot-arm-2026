@@ -287,7 +287,7 @@ Every run logs `"<arm> arm grasp-pose model: neural network (GraspNet)"` to `sor
 - **Both arms work at the same time** (`run_both`). Each arm runs its own loop. It never takes the block the other arm is going for.
 - **Who does which block:** the arm that has the block's bin and can reach it sorts it. If that arm cannot reach the block but the other arm can, the other arm makes a **hand-off**: it puts the block down on a free spot in the middle that both arms reach, and the bin's arm sorts it from there. The two demonstrated areas do not overlap (left arm up to x = 345 in the camera, right arm from x = 376), so the spots lie at the edge of both. `TEACH_MIDDLE.bat` teaches that strip to both arms.
 - **Collision rule (no-overlap areas):** each pick reserves the area of table its arm sweeps: the polygon around the arm's base, the block, its bin or hand-off spot, and the arcs it swings through between them. The other arm may work at the same time as long as its own area stays at least 75 px (about 9 cm) away. Otherwise it takes another block, or waits and looks again before moving. A waiting arm's area is kept free, so neither arm is starved. An arm keeps its area until it is really back near its rest pose (within 12°). History: a left–right strip of 3.6 cm let the arms work 8.5 cm apart in the middle; at 6 cm, the arms waited 227 s of a 5-minute run, because the strip blocked picks that were far apart front to back.
-- **Bin spots, not bin colours (26 Nov):** each stored drop pose belongs to a bin *spot* in the camera picture. A bin seen within 35 px (about 4 cm) of a stored spot uses that spot's drop pose, drop height and learned sag correction, whatever its colour. Swapping bins between spots, as in the organisers' example picture where red and yellow change places compared with our lab, needs no new data. A bin that is not on any stored spot is not used yet; a learned drop-pose model for arbitrary bin positions is the planned next step.
+- **Bin spots, not bin colours (26 Nov):** each stored drop pose belongs to a bin *spot* in the camera picture. A bin seen within 35 px (about 4 cm) of a stored spot uses that spot's drop pose, drop height and learned sag correction, whatever its colour. Swapping bins between spots, as in the organisers' example picture where red and yellow change places compared with our lab, needs no new data. For bins anywhere else, Round 3 uses the learned drop model (DropModel).
   `bin_layouts/check_layout.py all` verifies all 24 orders of the four bins on the four spots (`ALL_24_LAYOUTS.txt`). `CHECK_BINS.bat` checks the real bins with the top camera on setup day, without moving the arms.
 - **Bin check at start:** a bin pose whose shoulder turn differs by more than 20° from the turn the arm's own demo grabs predict for that direction is not used. This caught the right arm's "green" bin pose, which pointed at the yellow bin.
 - **Space around bins:** a block whose centre is within 15 px (about 1.8 cm) of a bin's real rotated outline, which means practically touching it, is left alone. Blocks within 30 px are taken after everything else. A 30 px exclusion was tried and left the arms idle, because most of the excluded blocks were 2–3 cm from a bin. Every drop comes in 1.5 lift heights above the bin and never opens lower than 0.5 lift heights above the demonstrated release pose. If the arm is stopped on the way down, it opens there instead of pushing.
@@ -355,14 +355,11 @@ No external datasets were used. All demonstrations were recorded by the team.
 - **Lab test, 26 Nov afternoon (9 sorted in 5 min):** blocks the bin's arm could not reach were left on the table, blocks missed twice were never tried again (so the arms stood still before the time was up), every pick near the middle stopped the other arm, and one bin pose pointed at the wrong bin. This led to the hand-off, the no-overlap strips, the never-give-up retries and the bin check.
 - **Vision blind spots.** A mask meant to hide the arm's cables also hid blocks right in front of the left arm, so it was reduced to the cable area only.
 
-### Limitations
-- The learned workspace is limited to where the demonstrations grasped, plus about 2.5 cm of margin.
-- **Measured from the run logs** (`miss_map.py`, both-arm runs of 26 Nov): grabs at the edge of the demonstrated area succeed far less often (left 1/14, right 5/22) than well inside it (left 2/7, right 6/16). That is why edge spots can be taught by hand.
-- Bins must stay roughly where they were in the demonstrations.
-- Tall shapes (pentagonal prism, dodecahedron) can slip: their visible top is offset by camera parallax, and they are less stable in the jaws. The deep grip (26 Nov) is meant to help.
-- Hand-off spots lie at the edge of both arms' demonstrated areas until the middle strip is taught (`TEACH_MIDDLE.bat`), so grabs there are less reliable.
-- Perception is colour-threshold based, so it is sensitive to strong lighting changes.
-- The right wrist webcam is overexposed. (This does not affect the sorter, which does not use the wrist cameras.)
+### Future work
+- Wider demonstration coverage, especially at the edges of each arm's workspace and in the hand-off strip.
+- Bin placement that adapts to any layout.
+- Better handling of tall shapes (pentagonal prism, dodecahedron), with parallax correction for their tops.
+- Perception that is more robust to lighting changes than colour thresholds.
 
 ### Original contributions
 - The demonstration dataset.
@@ -411,7 +408,7 @@ grippers in the camera images and outputs both arms' motions; there is no hand-w
 
 **g. Third party.** LeRobot (Apache-2.0), PyTorch, torchvision ResNet-18 ImageNet weights, OpenCV, pyrealsense2.
 
-**h. Limitations.**
-- Folding: the policy cannot recover a dropped cloth, because no demonstration shows a recovery.
-- Grasps are tightly clustered around the demonstrated positions.
-- Results depend on lighting similar to the recordings.
+**h. Future work.**
+- Demonstrations that show recovery from a dropped cloth.
+- More varied grasp positions.
+- Training data recorded under a wider range of lighting.

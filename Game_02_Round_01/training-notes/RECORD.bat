@@ -1,6 +1,6 @@
 @echo off
 REM GAME 2 ROUND 1 - POURING (up to 100 points, best of 3 runs)
-REM Records 50 more demos (Esc stops and saves any time) (or: RECORD.bat 5). Recipe: HOW_TO.txt in this folder.
+REM Records 50 more demos (Esc stops and saves any time) (or: RECORD.bat 5).
 echo.
 echo GAME 2 ROUND 1 - POURING (up to 100 points, best of 3 runs)
 echo HOW TO RECORD:

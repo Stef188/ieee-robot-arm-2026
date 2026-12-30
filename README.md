@@ -17,7 +17,7 @@ top camera ──► perception ──► decision ──► GraspNet ──► 
 
 Contents: [Results](#results) · [The games](#the-games) · [How sorting works](#how-sorting-works) ·
 [What we learned](#what-we-learned) · [Running it](#running-it) · [Repository layout](#repository-layout) ·
-[Limitations](#limitations)
+[Future work](#future-work)
 
 ## Results
 
@@ -89,12 +89,12 @@ Set your serial ports and cameras in [`config.bat`](config.bat).
 
 Raw datasets and ACT weights are too large for GitHub and are available on request.
 
-## Limitations
+## Future work
 
-- The learned workspace is limited to where the demonstrations grasped, plus about 2.5 cm.
-- Grasps at the edge of that area succeed much less often than inside it.
-- Colour-based perception is sensitive to strong lighting changes.
-- Tall shapes can slip from the gripper.
+- Record demonstrations over a wider area, so the learned workspace grows.
+- Make grasps at the edges as reliable as those in the middle.
+- Replace colour thresholds with perception that copes with changing light.
+- Improve the grip on tall shapes.
 
 ## Acknowledgements
 

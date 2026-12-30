@@ -1,6 +1,6 @@
 @echo off
 REM GAME 2 ROUND 2 - FOLDING (up to 100 points)
-REM Records 50 more demos (Esc stops and saves any time) (or: RECORD.bat 5). Recipe: HOW_TO.txt in this folder.
+REM Records 50 more demos (Esc stops and saves any time) (or: RECORD.bat 5).
 echo.
 echo GAME 2 ROUND 2 - FOLDING (up to 100 points)
 echo HOW TO RECORD:

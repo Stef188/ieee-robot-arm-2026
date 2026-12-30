@@ -6,7 +6,7 @@ Training : 200,000 steps in total (150k cloud GPU + 50k on the laptop), batch 8,
            final loss 0.060, offline joint error 1.39 deg (training-notes/TRAIN_NEW.bat).
 Dataset  : ieee_fold_new_clean - 43 teleoperated two-arm demonstrations with the final (deeper) grip,
            55,724 frames at 30 fps, 3 cameras (top, left wrist RealSense, right wrist C270) + joints of both
-           arms. Older demos with a different grip were left out on purpose (training-notes/NEW_GRIP_START.txt).
+           arms. Older demos with a different grip were left out on purpose.
            Cleaned with training-notes/CLEAN_NEW.bat (idle start/end frames trimmed).
 Inference: on the laptop wired to the arms only, no network (training-notes/RUN.bat).
 

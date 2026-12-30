@@ -21,7 +21,7 @@ set RIGHT_FOLLOWER=COM6
 set LEFT_LEADER=COM5
 set RIGHT_LEADER=COM3
 
-REM Camera indexes: run 1_find_cameras.bat, look at the saved pictures, fill in.
+REM Camera indexes / serial numbers.
 REM Leave a wrist camera EMPTY (nothing after =) if you do not have it. 17 Nov: camera 218622279738 fixed with new USB 3 extension.
 REM WRIST_TYPE=intelrealsense: wrist values are RealSense serial numbers. WRIST_TYPE=opencv: wrist values are indexes.
 set WRIST_TYPE=intelrealsense

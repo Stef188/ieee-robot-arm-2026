@@ -21,7 +21,6 @@ FOLDERS
                       of every autonomous pick (used by learn_from_runs.py); sag_comp.json
      models/          grasp_net_*.npz
      training-notes/  grasp_net_*.txt/json (training + leave-one-out evaluation), variants*.txt (model study)
-     videos/          see videos/README.txt
   Game_01_Round_02/ (Shape Sort)
      data/            photos.npz = 1,710 labelled crops from the photo session (ShapeNet training set);
                       crops_top_only_1630.npz = demo-derived crops (tried, not used - see documentation c);
@@ -29,7 +28,6 @@ FOLDERS
      models/          shape_net.pt (+ the same grasp_net_*.npz)
      training-notes/  shape_net_photos_*.txt = training + 5-fold cross-validation of the model in use;
                       shape_net_2026*.txt = earlier attempts on the demo data
-     videos/          see videos/README.txt
 
 EXTERNAL / LARGE FILES (raw LeRobot datasets, too large for GitHub)
   ieee_colour_v2      (202 episodes, colour-sorting demonstrations):   Google Drive (access on request): https://drive.google.com/drive/folders/18T76qVBEAcmT0PJbPxyNHgqOAVj7Pmiq?usp=drive_link

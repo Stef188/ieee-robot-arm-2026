@@ -18,6 +18,5 @@ SETUP DAY
      - nudge it onto the nearest spot if the organisers allow it, or
      - hand-teach that bin: TEACH_BIN.bat <left|right> <colour>  (the arm goes limp, hold the gripper ~5 cm above the
        middle of the bin, Enter). A taught bin is always used exactly.
-   The general fix for bins anywhere is a learned drop-pose model (not built yet).
 
 Files: check_layout.py (the checks), ALL_24_LAYOUTS.txt (proof all orders work), image_check.png (example output).
